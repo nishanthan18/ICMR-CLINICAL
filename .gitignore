@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+data/clinical_knowledge.db
+data/documents/*
+!data/documents/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+.venv/
+venv/
