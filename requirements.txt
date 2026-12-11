@@ -5,3 +5,4 @@ plotly>=5.20
 networkx>=3.2
 groq>=0.11
 google-genai>=1.0
+python-dotenv
