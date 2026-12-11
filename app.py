@@ -595,4 +595,3 @@ with tab_graph:
         "indicate that terms occur together in a passage; they do "
         "not establish causation or treatment recommendations."
     )
-```
